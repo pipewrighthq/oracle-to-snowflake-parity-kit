@@ -58,7 +58,7 @@ The `PLAYBOOK` names are the test object names the scripts use. They are kept as
 
 This free kit is the starting point. The full Pipewright guide and toolkit explain each trap with the SQL, a type-mapping table, the safe load procedure and a pre-cutover checklist.
 
-Coming soon. Star or watch this repository to be notified when it is released.
+Coming soon. To be notified when it is released, get the free kit download (with a short email series) at https://payhip.com/b/KqsgW or star and watch this repository.
 
 ## Notes
 
