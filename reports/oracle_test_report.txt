@@ -1,0 +1,28 @@
+Oracle test run: 2026-11-25 12:07:21
+Version: Oracle Database 11g Express Edition Release 11.2.0.2.0 - Production
+
+PASS  Trap1 plain NUMBER keeps decimals (12.75)
+PASS  Trap2 Oracle DATE holds a time part
+PASS  Trap3 empty string IS NULL in Oracle
+PASS  Trap4 'A' || NULL returns 'A' in Oracle
+PASS  Trap5 CHAR(5) is blank-padded to length 5
+PASS  date - date gives fractional days (0 < diff < 1)
+PASS  NVL
+PASS  NVL2
+PASS  DECODE
+PASS  ROWNUM limits rows
+PASS  CONNECT BY LEVEL generates rows
+PASS  MINUS
+PASS  LISTAGG
+PASS  seq.NEXTVAL
+PASS  (+) outer join
+PASS  Hash input string is built as expected
+INFO  DBMS_CRYPTO not usable here (ORA-06550: line 1, column 28:
+PLS-00201: identifier 'DBMS_CRYPTO' must be declared
+ORA-06550: line 1, column 7:
+PL/SQL: Statement ignored); trying DBMS_OBFUSCATION_TOOLKIT
+PASS  DBMS_OBFUSCATION_TOOLKIT MD5 equals independent Python MD5
+INFO  STANDARD_HASH is NOT available on this version (expected on 11g). Use DBMS_CRYPTO.
+
+17/17 passed.
+

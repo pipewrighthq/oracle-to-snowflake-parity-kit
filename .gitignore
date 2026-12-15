@@ -1,0 +1,6 @@
+.env
+*.env
+*.p8
+*.pem
+.playbook.env
+__pycache__/
